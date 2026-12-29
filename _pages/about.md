@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a PhD candidate in the [Energy and Resources Group](https://erg.berkeley.edu/) at UC Berkeley, focusing on grid planning strategies to accelerate power system decarbonization by better using existing infrastructure. 
+I'm a PhD candidate in the [Energy and Resources Group](https://erg.berkeley.edu/) at UC Berkeley, working to decarbonize energy systems faster by leveraging the grid we already have.
 
 My prior work has analyzed reconductoring with advanced conductors, surplus interconnection, integrating battery storage into the grid, siting data centers reliably & affordably, and - at present - building a nodal power flow model of the Western Interconnection to assess the operational feasibility of these strategies in practice. My work has helped inform legislation in 13 states (e.g., California's SB 1006, AB 3246, AB 1408) as well as federal policy (e.g. the Department of Energy, the White House, the Senate Budget Committee). I regularly collaborate with utilities, system operators, policymakers, industry partners, think tanks and consulting groups to translate technical research into actionable policy decisions - in the U.S., Europe, and across emerging economies such as India and Indonesia.
 
