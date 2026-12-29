@@ -6,7 +6,7 @@ subtitle: PhD Candidate, Energy and Resources Group, UC Berkeley
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: emilia_chojkiewicz_headshot.jpg
   image_circular: true # crops the image to make it circular
   more_info: # >
    # <p>Energy and Resources Group</p>
